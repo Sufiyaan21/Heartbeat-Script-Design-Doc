@@ -1,7 +1,0 @@
-Heartbeat Digest runs every 30 minutes only when the founder's MacBook is active, then sends a one-minute briefing to Slack (email fallback). The digest has four blocks: Client Risk (escalations, unanswered asks, renewal threats), Delivery Risk (blocked owners, slipping milestones, near deadlines), Conversation Signals (frustration, repeated follow-ups, scope drift), and Business Pulse (deal movement, invoice exposure). Each line includes owner, reason, and next step.
-
-Urgency is explainable and scored 0-100 from Impact, Time Sensitivity, and Confidence. Impact uses account value and contractual exposure. Time Sensitivity uses deadline language, blocker terms, and response windows. Confidence increases when multiple sources confirm the same issue. Buckets: Urgent (>=70), Watch (40-69), Informational (<40).
-
-MCP/server choice (and why): Slack MCP for client conversation truth; GitHub MCP for delivery velocity via blocked/stale PR signals; CRM MCP for account tier and renewal context; PM MCP (Jira/Asana/Linear) for execution risk; Calendar/Email MCP for commitment windows. These are chosen over raw dashboards because they map directly to founder decisions, not engineering detail. Current prototype is live on Slack + GitHub; CRM/PM/Calendar connectors are planned in phased rollout.
-
-Hardest tradeoffs: choosing explainable rules over black-box AI ranking, keeping digest short over complete coverage, and prioritizing client-impact signals over deep technical telemetry.

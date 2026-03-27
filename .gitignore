@@ -30,3 +30,6 @@ logs/*.jsonl
 
 # Editor
 .vscode/
+
+# Local docs (keep on disk, don't publish)
+docs/
